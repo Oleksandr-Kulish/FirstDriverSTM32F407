@@ -178,7 +178,22 @@ void GPIO_ToggleOutputPin(GPIO_Reg* pGPIOx , uint8_t pinNumber)
 }
 
 //IRQ configuration
-//void GPIO_IRQ_Config(uint8_t IRQNumber , uint8_t IRQPriority , uint8_t enable);
+void GPIO_IRQ_Config(uint8_t IRQNumber , uint8_t IRQPriority , uint8_t en_di)
+{
+	uint8_t temp1 = IRQNumber / 32U;
+	uint8_t temp2 = IRQNumber % 32U;
+
+	if(en_di == ENABLE)
+	{
+		volatile uint32_t* ISER = (volatile uint32_t*) (NVIC_ISER0 + (0x04U * temp1));
+		*ISER |= (0x01U << temp2);
+	}
+	else
+	{
+		volatile uint32_t* ICER = (volatile uint32_t*) (NVIC_ICER0 + (0x04U * temp1));
+		*ICER |= (0x01U << temp2);
+	}
+}
 //void GPIO_IRQ_Handling(uint8_t pinNumber);
 
 
