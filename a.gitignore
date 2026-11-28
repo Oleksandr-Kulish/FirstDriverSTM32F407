@@ -1,0 +1,21 @@
+# Build outputs
+Debug/
+Release/
+build/
+
+# IDE and Eclipse metadata cache
+.metadata/
+.settings/*.prefs
+*.launch
+
+# Temporary / object files
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.mxproject
