@@ -60,6 +60,10 @@
 #define NVIC_ICER1 			0xE000E184U
 #define NVIC_ICER2 			0xE000E188U
 
+#define NVIC_IPR_BASEADDR 	0xE000E400U // interrupt priority register base address
+
+#define NO_PR_BITS_IMPLEMENTED 4U
+
 typedef struct
 {
 	volatile uint32_t MODER; // port mode register

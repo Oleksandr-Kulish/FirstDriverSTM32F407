@@ -188,11 +188,20 @@ void GPIO_IRQ_Config(uint8_t IRQNumber , uint8_t IRQPriority , uint8_t en_di)
 		volatile uint32_t* ISER = (volatile uint32_t*) (NVIC_ISER0 + (0x04U * temp1));
 		*ISER |= (0x01U << temp2);
 	}
-	else
+	else if (en_di == DISABLE)
 	{
 		volatile uint32_t* ICER = (volatile uint32_t*) (NVIC_ICER0 + (0x04U * temp1));
 		*ICER |= (0x01U << temp2);
 	}
+
+	uint8_t ipr_reg_idx   = IRQNumber / 4U;
+	uint8_t ipr_field_idx = IRQNumber % 4U;
+	uint8_t shift_amount = (ipr_field_idx * 8U) + (8U - NO_PR_BITS_IMPLEMENTED);
+
+	volatile uint32_t* IPR = (volatile uint32_t*)(NVIC_IPR_BASEADDR + (0x04U * ipr_reg_idx));
+
+	*IPR &= ~(0xFFU << (ipr_field_idx * 8U));
+	*IPR |=  ((uint32_t)(IRQPriority & 0x0FU) << shift_amount);
 }
 //void GPIO_IRQ_Handling(uint8_t pinNumber);
 
