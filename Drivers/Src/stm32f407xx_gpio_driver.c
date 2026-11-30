@@ -203,7 +203,14 @@ void GPIO_IRQ_Config(uint8_t IRQNumber , uint8_t IRQPriority , uint8_t en_di)
 	*IPR &= ~(0xFFU << (ipr_field_idx * 8U));
 	*IPR |=  ((uint32_t)(IRQPriority & 0x0FU) << shift_amount);
 }
-//void GPIO_IRQ_Handling(uint8_t pinNumber);
+
+void GPIO_IRQ_Handling(uint8_t pinNumber)
+{
+	if(EXTI->PR & (uint32_t)(1U << pinNumber))
+	{
+		EXTI->PR |= (1U << pinNumber);
+	}
+}
 
 
 

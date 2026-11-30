@@ -145,7 +145,7 @@ typedef struct
 
 #define RCC 				((RCC_Reg*)RCC_BASEADDR)
 #define EXTI 				((EXTI_Reg*)EXTI_BASEADDR)
-#define SYSCFG      		((SYSCFG_Reg*) SYSCFG_BASE_ADDR)
+#define SYSCFG      		((SYSCFG_Reg*) SYSCFG_BASEADDR)
 
 #define GPIOA_CLK_EN()      (RCC->AHB1ENR |= (1 << 0))
 #define GPIOB_CLK_EN()      (RCC->AHB1ENR |= (1 << 1))
