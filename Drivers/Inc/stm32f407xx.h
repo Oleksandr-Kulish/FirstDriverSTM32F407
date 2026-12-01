@@ -8,6 +8,7 @@
 #include <stdint.h>
 #include <stm32f407xx_gpio_driver.h>
 #include <stm32f407xx_systick_driver.h>
+#include <stm32f407xx_ADC_driver.h>
 
 #ifndef INC_STM32F407XX_H_
 #define INC_STM32F407XX_H_
@@ -191,11 +192,5 @@ typedef struct
 #define IRQ_EXTI4           10U
 #define IRQ_EXTI9_5         23U
 #define IRQ_EXTI15_10       40U
-
-
-
-
-
-
 
 #endif /* INC_STM32F407XX_H_ */
