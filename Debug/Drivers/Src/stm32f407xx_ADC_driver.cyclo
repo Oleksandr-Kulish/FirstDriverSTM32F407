@@ -1,0 +1,2 @@
+../Drivers/Src/stm32f407xx_ADC_driver.c:9:6:ADC1_Init	1
+../Drivers/Src/stm32f407xx_ADC_driver.c:42:10:ADC1_Read	2
