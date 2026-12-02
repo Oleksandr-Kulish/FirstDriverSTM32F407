@@ -1,0 +1,5 @@
+../Src/004_led_adc_exercise.c:23:5:main	10
+../Src/004_led_adc_exercise.c:107:6:EXTI0_IRQHandler	1
+../Src/004_led_adc_exercise.c:113:6:LedEnable	1
+../Src/004_led_adc_exercise.c:118:6:LedDisable	1
+../Src/004_led_adc_exercise.c:123:6:LedToggle	1

@@ -32,3 +32,13 @@ uint32_t millis(void)
 {
     return g_ms_ticks;
 }
+
+void delay(uint32_t ms)
+{
+    uint32_t start_tick = millis();
+
+    /* Беззнакова різниця (uint32_t) коректно працює навіть при переповненні g_ms_ticks */
+    while ((millis() - start_tick) < ms)
+    {
+    }
+}

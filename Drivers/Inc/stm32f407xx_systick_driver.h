@@ -26,5 +26,6 @@ typedef struct
 
 void SysTick_Init_1ms(void);
 uint32_t millis(void);
+void delay(uint32_t ms);
 
 #endif /* INC_STM32F407XX_SYSTICK_DRIVER_H_ */
