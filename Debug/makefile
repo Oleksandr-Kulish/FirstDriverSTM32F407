@@ -34,34 +34,34 @@ $(wildcard ../makefile.init) \
 $(wildcard ../makefile.targets) \
 
 
-BUILD_ARTIFACT_NAME := FirstDriverSTM32F407
+BUILD_ARTIFACT_NAME := FirstDriver
 BUILD_ARTIFACT_EXTENSION := elf
 BUILD_ARTIFACT_PREFIX :=
 BUILD_ARTIFACT := $(BUILD_ARTIFACT_PREFIX)$(BUILD_ARTIFACT_NAME)$(if $(BUILD_ARTIFACT_EXTENSION),.$(BUILD_ARTIFACT_EXTENSION),)
 
 # Add inputs and outputs from these tool invocations to the build variables 
 EXECUTABLES += \
-FirstDriverSTM32F407.elf \
+FirstDriver.elf \
 
 MAP_FILES += \
-FirstDriverSTM32F407.map \
+FirstDriver.map \
 
 SIZE_OUTPUT += \
 default.size.stdout \
 
 OBJDUMP_LIST += \
-FirstDriverSTM32F407.list \
+FirstDriver.list \
 
 
 # All Target
 all: main-build
 
 # Main-build Target
-main-build: FirstDriverSTM32F407.elf secondary-outputs
+main-build: FirstDriver.elf secondary-outputs
 
 # Tool invocations
-FirstDriverSTM32F407.elf FirstDriverSTM32F407.map: $(OBJS) $(USER_OBJS) C:\Users\oleks\STM32CubeIDE\workspace_1.19.0\FirstDriverSTM32F407\STM32F407VGTX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "FirstDriverSTM32F407.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\oleks\STM32CubeIDE\workspace_1.19.0\FirstDriverSTM32F407\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="FirstDriverSTM32F407.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+FirstDriver.elf FirstDriver.map: $(OBJS) $(USER_OBJS) C:\Users\oleks\STM32CubeIDE\workspace_1.19.0\FirstDriver\STM32F407VGTX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "FirstDriver.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m4 -T"C:\Users\oleks\STM32CubeIDE\workspace_1.19.0\FirstDriver\STM32F407VGTX_FLASH.ld" --specs=nosys.specs -Wl,-Map="FirstDriver.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 
@@ -70,14 +70,14 @@ default.size.stdout: $(EXECUTABLES) makefile objects.list $(OPTIONAL_TOOL_DEPS)
 	@echo 'Finished building: $@'
 	@echo ' '
 
-FirstDriverSTM32F407.list: $(EXECUTABLES) makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-objdump -h -S $(EXECUTABLES) > "FirstDriverSTM32F407.list"
+FirstDriver.list: $(EXECUTABLES) makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-objdump -h -S $(EXECUTABLES) > "FirstDriver.list"
 	@echo 'Finished building: $@'
 	@echo ' '
 
 # Other Targets
 clean:
-	-$(RM) FirstDriverSTM32F407.elf FirstDriverSTM32F407.list FirstDriverSTM32F407.map default.size.stdout
+	-$(RM) FirstDriver.elf FirstDriver.list FirstDriver.map default.size.stdout
 	-@echo ' '
 
 secondary-outputs: $(SIZE_OUTPUT) $(OBJDUMP_LIST)

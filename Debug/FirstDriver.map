@@ -67,6 +67,43 @@ Discarded input sections
  .text          0x00000000        0x0 ./Drivers/Src/stm32f407xx_ADC_driver.o
  .data          0x00000000        0x0 ./Drivers/Src/stm32f407xx_ADC_driver.o
  .bss           0x00000000        0x0 ./Drivers/Src/stm32f407xx_ADC_driver.o
+ .group         0x00000000        0xc ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .group         0x00000000        0xc ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .group         0x00000000        0xc ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .group         0x00000000        0xc ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .group         0x00000000        0xc ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .group         0x00000000        0xc ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .group         0x00000000        0xc ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .group         0x00000000        0xc ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .group         0x00000000        0xc ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .group         0x00000000        0xc ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .group         0x00000000        0xc ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .group         0x00000000        0xc ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .text          0x00000000        0x0 ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .data          0x00000000        0x0 ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .bss           0x00000000        0x0 ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .debug_info    0x00000000       0x69 ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .debug_abbrev  0x00000000       0x28 ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .debug_aranges
+                0x00000000       0x18 ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .debug_macro   0x00000000       0xa2 ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .debug_macro   0x00000000      0xae4 ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .debug_macro   0x00000000       0x22 ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .debug_macro   0x00000000       0x8e ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .debug_macro   0x00000000       0x51 ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .debug_macro   0x00000000      0x103 ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .debug_macro   0x00000000       0x6a ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .debug_macro   0x00000000      0x1df ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .debug_macro   0x00000000       0x6a ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .debug_macro   0x00000000       0x1c ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .debug_macro   0x00000000       0x28 ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .debug_macro   0x00000000      0x361 ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .debug_macro   0x00000000       0x94 ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .debug_line    0x00000000      0x591 ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .debug_str     0x00000000     0x5436 ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .comment       0x00000000       0x44 ./Drivers/Src/stm32f407xx_SPI_driver.o
+ .ARM.attributes
+                0x00000000       0x34 ./Drivers/Src/stm32f407xx_SPI_driver.o
  .group         0x00000000        0xc ./Drivers/Src/stm32f407xx_gpio_driver.o
  .group         0x00000000        0xc ./Drivers/Src/stm32f407xx_gpio_driver.o
  .group         0x00000000        0xc ./Drivers/Src/stm32f407xx_gpio_driver.o
@@ -101,7 +138,7 @@ Discarded input sections
  .debug_macro   0x00000000      0x1df ./Drivers/Src/stm32f407xx_gpio_driver.o
  .debug_macro   0x00000000       0x1c ./Drivers/Src/stm32f407xx_gpio_driver.o
  .debug_macro   0x00000000       0x28 ./Drivers/Src/stm32f407xx_gpio_driver.o
- .debug_macro   0x00000000      0x226 ./Drivers/Src/stm32f407xx_gpio_driver.o
+ .debug_macro   0x00000000      0x361 ./Drivers/Src/stm32f407xx_gpio_driver.o
  .group         0x00000000        0xc ./Drivers/Src/stm32f407xx_systick_driver.o
  .group         0x00000000        0xc ./Drivers/Src/stm32f407xx_systick_driver.o
  .group         0x00000000        0xc ./Drivers/Src/stm32f407xx_systick_driver.o
@@ -144,7 +181,7 @@ Discarded input sections
  .debug_macro   0x00000000       0x6a ./Src/004_led_adc_exercise.o
  .debug_macro   0x00000000       0x1c ./Src/004_led_adc_exercise.o
  .debug_macro   0x00000000       0x28 ./Src/004_led_adc_exercise.o
- .debug_macro   0x00000000      0x226 ./Src/004_led_adc_exercise.o
+ .debug_macro   0x00000000      0x361 ./Src/004_led_adc_exercise.o
  .group         0x00000000        0xc ./Src/syscalls.o
  .group         0x00000000        0xc ./Src/syscalls.o
  .group         0x00000000        0xc ./Src/syscalls.o
@@ -275,7 +312,7 @@ Discarded input sections
  .debug_macro   0x00000000       0x16 ./Src/syscalls.o
  .debug_macro   0x00000000       0xce ./Src/syscalls.o
  .debug_line    0x00000000      0xb1e ./Src/syscalls.o
- .debug_str     0x00000000     0x99fd ./Src/syscalls.o
+ .debug_str     0x00000000     0x99f4 ./Src/syscalls.o
  .comment       0x00000000       0x44 ./Src/syscalls.o
  .debug_frame   0x00000000      0x2ac ./Src/syscalls.o
  .ARM.attributes
@@ -340,7 +377,7 @@ Discarded input sections
  .debug_macro   0x00000000       0x6a ./Src/sysmem.o
  .debug_macro   0x00000000      0x1df ./Src/sysmem.o
  .debug_line    0x00000000      0x73f ./Src/sysmem.o
- .debug_str     0x00000000     0x779b ./Src/sysmem.o
+ .debug_str     0x00000000     0x7792 ./Src/sysmem.o
  .comment       0x00000000       0x44 ./Src/sysmem.o
  .debug_frame   0x00000000       0x34 ./Src/sysmem.o
  .ARM.attributes
@@ -590,6 +627,7 @@ LOAD C:/Program Files/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cu
 LOAD C:/Program Files/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 LOAD C:/Program Files/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
 LOAD ./Drivers/Src/stm32f407xx_ADC_driver.o
+LOAD ./Drivers/Src/stm32f407xx_SPI_driver.o
 LOAD ./Drivers/Src/stm32f407xx_gpio_driver.o
 LOAD ./Drivers/Src/stm32f407xx_systick_driver.o
 LOAD ./Src/004_led_adc_exercise.o
@@ -932,7 +970,7 @@ LOAD C:/Program Files/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cu
                 0x00000147       0x34 C:/Program Files/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-init.o)
  .ARM.attributes
                 0x0000017b       0x22 C:/Program Files/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/thumb/v7e-m+fp/hard/crtn.o
-OUTPUT(FirstDriverSTM32F407.elf elf32-littlearm)
+OUTPUT(FirstDriver.elf elf32-littlearm)
 LOAD linker stubs
 LOAD C:/Program Files/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc.a
 LOAD C:/Program Files/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a
@@ -977,7 +1015,7 @@ LOAD C:/Program Files/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cu
  .debug_rnglists
                 0x000000c4       0x19 ./Startup/startup_stm32f407vgtx.o
 
-.debug_macro    0x00000000     0x1436
+.debug_macro    0x00000000     0x1571
  .debug_macro   0x00000000       0x8f ./Drivers/Src/stm32f407xx_ADC_driver.o
  .debug_macro   0x0000008f      0xae4 ./Drivers/Src/stm32f407xx_ADC_driver.o
  .debug_macro   0x00000b73       0x22 ./Drivers/Src/stm32f407xx_ADC_driver.o
@@ -989,26 +1027,26 @@ LOAD C:/Program Files/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cu
  .debug_macro   0x00000fc0       0x6a ./Drivers/Src/stm32f407xx_ADC_driver.o
  .debug_macro   0x0000102a       0x1c ./Drivers/Src/stm32f407xx_ADC_driver.o
  .debug_macro   0x00001046       0x28 ./Drivers/Src/stm32f407xx_ADC_driver.o
- .debug_macro   0x0000106e      0x226 ./Drivers/Src/stm32f407xx_ADC_driver.o
- .debug_macro   0x00001294       0x8b ./Drivers/Src/stm32f407xx_gpio_driver.o
- .debug_macro   0x0000131f       0x72 ./Drivers/Src/stm32f407xx_systick_driver.o
- .debug_macro   0x00001391       0x16 ./Drivers/Src/stm32f407xx_systick_driver.o
- .debug_macro   0x000013a7       0x8f ./Src/004_led_adc_exercise.o
+ .debug_macro   0x0000106e      0x361 ./Drivers/Src/stm32f407xx_ADC_driver.o
+ .debug_macro   0x000013cf       0x8b ./Drivers/Src/stm32f407xx_gpio_driver.o
+ .debug_macro   0x0000145a       0x72 ./Drivers/Src/stm32f407xx_systick_driver.o
+ .debug_macro   0x000014cc       0x16 ./Drivers/Src/stm32f407xx_systick_driver.o
+ .debug_macro   0x000014e2       0x8f ./Src/004_led_adc_exercise.o
 
-.debug_line     0x00000000     0x1d7f
- .debug_line    0x00000000      0x609 ./Drivers/Src/stm32f407xx_ADC_driver.o
- .debug_line    0x00000609      0xa67 ./Drivers/Src/stm32f407xx_gpio_driver.o
- .debug_line    0x00001070      0x5bb ./Drivers/Src/stm32f407xx_systick_driver.o
- .debug_line    0x0000162b      0x6d9 ./Src/004_led_adc_exercise.o
- .debug_line    0x00001d04       0x7b ./Startup/startup_stm32f407vgtx.o
+.debug_line     0x00000000     0x1d5b
+ .debug_line    0x00000000      0x600 ./Drivers/Src/stm32f407xx_ADC_driver.o
+ .debug_line    0x00000600      0xa5e ./Drivers/Src/stm32f407xx_gpio_driver.o
+ .debug_line    0x0000105e      0x5b2 ./Drivers/Src/stm32f407xx_systick_driver.o
+ .debug_line    0x00001610      0x6d0 ./Src/004_led_adc_exercise.o
+ .debug_line    0x00001ce0       0x7b ./Startup/startup_stm32f407vgtx.o
 
-.debug_str      0x00000000     0x5102
- .debug_str     0x00000000     0x5102 ./Drivers/Src/stm32f407xx_ADC_driver.o
-                               0x4ebf (size before relaxing)
- .debug_str     0x00005102     0x508f ./Drivers/Src/stm32f407xx_gpio_driver.o
- .debug_str     0x00005102     0x3ebe ./Drivers/Src/stm32f407xx_systick_driver.o
- .debug_str     0x00005102     0x4f0e ./Src/004_led_adc_exercise.o
- .debug_str     0x00005102       0x87 ./Startup/startup_stm32f407vgtx.o
+.debug_str      0x00000000     0x55d0
+ .debug_str     0x00000000     0x55d0 ./Drivers/Src/stm32f407xx_ADC_driver.o
+                               0x538d (size before relaxing)
+ .debug_str     0x000055d0     0x555d ./Drivers/Src/stm32f407xx_gpio_driver.o
+ .debug_str     0x000055d0     0x3eb5 ./Drivers/Src/stm32f407xx_systick_driver.o
+ .debug_str     0x000055d0     0x53dc ./Src/004_led_adc_exercise.o
+ .debug_str     0x000055d0       0x7e ./Startup/startup_stm32f407vgtx.o
 
 .comment        0x00000000       0x43
  .comment       0x00000000       0x43 ./Drivers/Src/stm32f407xx_ADC_driver.o
@@ -1025,6 +1063,6 @@ LOAD C:/Program Files/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cu
  .debug_frame   0x0000033c       0x2c C:/Program Files/ST/STM32CubeIDE_1.19.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(libc_a-init.o)
 
 .debug_line_str
-                0x00000000       0x6b
+                0x00000000       0x62
  .debug_line_str
-                0x00000000       0x6b ./Startup/startup_stm32f407vgtx.o
+                0x00000000       0x62 ./Startup/startup_stm32f407vgtx.o

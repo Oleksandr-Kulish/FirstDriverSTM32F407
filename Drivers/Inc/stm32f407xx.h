@@ -193,4 +193,93 @@ typedef struct
 #define IRQ_EXTI9_5         23U
 #define IRQ_EXTI15_10       40U
 
+#define SPI1_BASE_ADDR          0x40013000UL    /* APB2 */
+#define SPI2_BASE_ADDR          0x40003800UL    /* APB1 */
+#define SPI3_BASE_ADDR          0x40003C00UL    /* APB1 */
+
+/*
+ * Peripheral register definition structure for SPI (RM0090, section 28)
+ */
+typedef struct
+{
+    volatile uint32_t CR1;          /* SPI control register 1,              offset: 0x00 */
+    volatile uint32_t CR2;          /* SPI control register 2,              offset: 0x04 */
+    volatile uint32_t SR;           /* SPI status register,                 offset: 0x08 */
+    volatile uint32_t DR;           /* SPI data register,                   offset: 0x0C */
+    volatile uint32_t CRCPR;        /* SPI CRC polynomial register,         offset: 0x10 */
+    volatile uint32_t RXCRCR;       /* SPI RX CRC register,                 offset: 0x14 */
+    volatile uint32_t TXCRCR;       /* SPI TX CRC register,                 offset: 0x18 */
+    volatile uint32_t I2SCFGR;      /* SPI_I2S configuration register,      offset: 0x1C */
+    volatile uint32_t I2SPR;        /* SPI_I2S prescaler register,          offset: 0x20 */
+} SPI_Reg;
+
+/*
+ * Peripheral definitions (Peripheral base addresses typecasted to SPI_Reg*)
+ */
+#define SPI1                    ((SPI_Reg*) SPI1_BASE_ADDR)
+#define SPI2                    ((SPI_Reg*) SPI2_BASE_ADDR)
+#define SPI3                    ((SPI_Reg*) SPI3_BASE_ADDR)
+
+/*
+ * Clock Enable Macros for SPIx peripherals
+ */
+#define SPI1_CLK_EN()           (RCC->APB2ENR |= (1U << 12U))
+#define SPI2_CLK_EN()           (RCC->APB1ENR |= (1U << 14U))
+#define SPI3_CLK_EN()           (RCC->APB1ENR |= (1U << 15U))
+
+/*
+ * Clock Disable Macros for SPIx peripherals
+ */
+#define SPI1_CLK_DI()           (RCC->APB2ENR &= ~(1U << 12U))
+#define SPI2_CLK_DI()           (RCC->APB1ENR &= ~(1U << 14U))
+#define SPI3_CLK_DI()           (RCC->APB1ENR &= ~(1U << 15U))
+
+/*
+ * Macros to reset SPIx peripherals
+ */
+#define SPI1_REG_RESET()        do { (RCC->APB2RSTR |= (1U << 12U)); (RCC->APB2RSTR &= ~(1U << 12U)); } while(0)
+#define SPI2_REG_RESET()        do { (RCC->APB1RSTR |= (1U << 14U)); (RCC->APB1RSTR &= ~(1U << 14U)); } while(0)
+#define SPI3_REG_RESET()        do { (RCC->APB1RSTR |= (1U << 15U)); (RCC->APB1RSTR &= ~(1U << 15U)); } while(0)
+
+/*
+ * Bit position definitions of SPI_CR1 register
+ */
+#define SPI_CR1_CPHA            0U
+#define SPI_CR1_CPOL            1U
+#define SPI_CR1_MSTR            2U
+#define SPI_CR1_BR              3U
+#define SPI_CR1_SPE             6U
+#define SPI_CR1_LSBFIRST        7U
+#define SPI_CR1_SSI             8U
+#define SPI_CR1_SSM             9U
+#define SPI_CR1_RXONLY          10U
+#define SPI_CR1_DFF             11U
+#define SPI_CR1_CRCNEXT         12U
+#define SPI_CR1_CRCEN           13U
+#define SPI_CR1_BIDIOE          14U
+#define SPI_CR1_BIDIMODE        15U
+
+/*
+ * Bit position definitions of SPI_CR2 register
+ */
+#define SPI_CR2_RXDMAEN         0U
+#define SPI_CR2_TXDMAEN         1U
+#define SPI_CR2_SSOE            2U
+#define SPI_CR2_FRF             4U
+#define SPI_CR2_ERRIE           5U
+#define SPI_CR2_RXNEIE          6U
+#define SPI_CR2_TXEIE           7U
+
+/*
+ * Bit position definitions of SPI_SR register
+ */
+#define SPI_SR_RXNE             0U
+#define SPI_SR_TXE              1U
+#define SPI_SR_CHSIDE           2U
+#define SPI_SR_UDR              3U
+#define SPI_SR_CRCERR           4U
+#define SPI_SR_MODF             5U
+#define SPI_SR_OVR              6U
+#define SPI_SR_BSY              7U
+#define SPI_SR_FRE              8U
 #endif /* INC_STM32F407XX_H_ */
