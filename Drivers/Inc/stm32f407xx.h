@@ -9,6 +9,7 @@
 #include <stm32f407xx_gpio_driver.h>
 #include <stm32f407xx_systick_driver.h>
 #include <stm32f407xx_ADC_driver.h>
+#include <stm32f407xx_spi_driver.h>
 
 #ifndef INC_STM32F407XX_H_
 #define INC_STM32F407XX_H_

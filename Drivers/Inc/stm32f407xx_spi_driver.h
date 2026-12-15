@@ -46,6 +46,7 @@ typedef struct
 #define SPI_BUS_CONFIG_FD               1U
 #define SPI_BUS_CONFIG_HD               2U
 #define SPI_BUS_CONFIG_SIMPLEX_RXONLY   3U
+#define SPI_BUS_CONFIG_SIMPLEX_TXONLY	4U
 
 /*
  * @SPI_SclkSpeed
