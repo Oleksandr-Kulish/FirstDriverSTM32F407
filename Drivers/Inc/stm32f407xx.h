@@ -185,6 +185,8 @@ typedef struct
 #define RESET 				DISABLE
 #define GPIO_PIN_SET 		1
 #define GPIO_PIN_RESET  	0
+#define FLAG_SET			1
+#define FLAG_RESET			0
 
 #define IRQ_EXTI0           6U
 #define IRQ_EXTI1           7U

@@ -7,6 +7,15 @@
 
 #include <stm32f407xx_spi_driver.h>
 
+uint8_t SPI_GetFlagStatus(SPI_Reg* pSPIx , uint32_t FlagName)
+{
+	if(pSPIx->SR & FlagName)
+	{
+		return FLAG_SET;
+	}
+
+	return FLAG_RESET;
+}
 
 void SPI_ClockControl(SPI_Reg *pSPIx, uint8_t EnorDi)
 {
@@ -108,7 +117,16 @@ void SPI_DeInit(SPI_Reg *pSPIx)
 /*
  * Data Send and Receive (Blocking / Polling)
  */
-//void SPI_SendData(SPI_Reg *pSPIx, uint8_t *pTxBuffer, uint32_t Len);
+void SPI_SendData(SPI_Reg *pSPIx, uint8_t *pTxBuffer, uint32_t Len)
+{
+	while(Len > 0)
+	{
+		while(SPI_GetFlagStatus(pSPIx, SPI_FLAG_TXE) == FLAG_ENABLE)
+		{
+
+		}
+	}
+}
 //void SPI_ReceiveData(SPI_Reg *pSPIx, uint8_t *pRxBuffer, uint32_t Len);
 
 /*
